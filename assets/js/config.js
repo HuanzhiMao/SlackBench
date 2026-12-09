@@ -8,10 +8,9 @@ window.SLACKBENCH_CONFIG = {
     paper: "https://openreview.net/forum?id=Nc9EWtWWx4",
     neurips: "https://neurips.cc/virtual/2026/poster/139475",
     arxiv: "https://arxiv.org/abs/2611.05512",
-    code: null,     // e.g. "https://github.com/<org>/slackbench"
-    dataset: "https://huggingface.co/datasets/HuanzhiMao/SlackBench",
+    dataset: "https://huggingface.co/datasets/HuanzhiMao/SlackBench",  // environment data (Hugging Face)
     harbor: "https://github.com/harbor-framework/harbor"
   },
   contact: "huanzhimao@berkeley.edu",
-  updated: "2026-11-11"
+  updated: "2026-12-08"
 };

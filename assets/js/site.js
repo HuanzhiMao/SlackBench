@@ -22,18 +22,6 @@
         a.removeAttribute("target");
       }
     });
-    /* prose that only makes sense once a link exists */
-    document.querySelectorAll("[data-link-text]").forEach(function (el) {
-      var url = links[el.getAttribute("data-link-text")];
-      if (url) {
-        el.textContent = "";
-        el.appendChild(document.createTextNode("The code is on "));
-        var a = document.createElement("a");
-        a.href = url; a.target = "_blank"; a.rel = "noopener"; a.textContent = "GitHub";
-        el.appendChild(a);
-        el.appendChild(document.createTextNode("."));
-      }
-    });
     if (CFG.contact) {
       document.querySelectorAll("[data-contact]").forEach(function (a) {
         a.href = "mailto:" + CFG.contact;

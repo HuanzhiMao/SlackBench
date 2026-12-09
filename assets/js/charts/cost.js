@@ -1,5 +1,5 @@
 /* ===========================================================================
-   cost.js: Finding 03, "Cost and accuracy are only loosely linked" (#viz-cost)
+   cost.js: Finding 03, "Cost varies widely with pricing and harness" (#viz-cost)
 
    Scatter of Overall accuracy (%) against either the cost of one full run of
    SlackBench (log x) or the average number of steps per task (linear x),

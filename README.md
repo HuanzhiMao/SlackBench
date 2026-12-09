@@ -24,7 +24,7 @@ The project inherits the user site's custom domain: [https://huanzhimao.github.i
 
 Keep the canonical URL, `og:url`, `og:image`, and `twitter:image` in `index.html` aligned with the production domain and `/SlackBench/` path. Social-card image URLs must remain absolute. After changing the domain or deployment path, update those tags and verify the published page and assets.
 
-## Edit links (arXiv, code, dataset)
+## Edit links (paper, arXiv, Hugging Face)
 
 Every external link is set in **`assets/js/config.js`**:
 
@@ -33,15 +33,16 @@ links: {
   paper: "https://openreview.net/forum?id=Nc9EWtWWx4",
   neurips: "https://neurips.cc/virtual/2026/poster/139475",
   arxiv: "https://arxiv.org/abs/2611.05512",
-  code: null,     // set to the GitHub repo URL
-  dataset: "https://huggingface.co/datasets/HuanzhiMao/SlackBench",
+  dataset: "https://huggingface.co/datasets/HuanzhiMao/SlackBench",  // environment data (Hugging Face)
   harbor: "https://github.com/harbor-framework/harbor"
 },
 contact: "huanzhimao@berkeley.edu",
-updated: "2026-11-11"
+updated: "2026-12-08"
 ```
 
-A link left as `null` shows as a disabled **Soon** button. Setting it turns on every button, nav icon and footer link that points there.
+Every button and footer link with a matching `data-link` attribute takes its URL from here; a link set to `null` shows as disabled. The same URLs are also written into `index.html` so the page works without JavaScript, so update both.
+
+There is no code release: SlackBench is distributed as a Harbor dataset. The environment data is on Hugging Face (gated, with automatic approval), while the full dataset file (with the reference answers) is shared by email on request to avoid data contamination. The request emails (`huanzhimao@berkeley.edu`, `mingxuanl@uchicago.edu`) are written directly in `index.html`, in the "Get and run SlackBench" card (`#access`) and the FAQ.
 
 ## Update the numbers
 
@@ -59,7 +60,7 @@ The script:
 - parses the five failure trajectories in `appendix/B.Failure_modes.tex`;
 - keeps the few chart inputs that appear only in prose (human baseline, answer-first rates, judge agreement, the average CLI gain) in a `STATIC` block near the end of the script, each labeled with its paper section, and checks the average CLI gain against the table.
 
-**Prose maintained by hand in `index.html`:** the hero, the stats band, the leaderboard heading and notes, the category cards and task-mix bar, the environment section (pipeline, channel table, tool lists, evaluation setup), all findings text, the failure-mode cards, the FAQ, the BibTeX, and the meta/social descriptions. When results change, search `index.html` for the old values. Also check `tools/og.html`, then re-render the social card.
+**Prose maintained by hand in `index.html`:** the hero, the stats band, the "Get and run SlackBench" card, the leaderboard heading and notes, the category cards and task-mix bar, the environment section (pipeline, channel table, tool lists, evaluation setup), all findings text, the failure-mode cards, the FAQ, the BibTeX, and the meta/social descriptions. When results change, search `index.html` for the old values. Also check `tools/og.html`, then re-render the social card.
 
 ## Regenerate the social card and icons
 

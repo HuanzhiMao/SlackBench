@@ -152,7 +152,7 @@
     });
     api.tableTwin(host, {
       summary: "Show data table",
-      caption: "Pass rate (%) with Slack MCP tools (MCP) and with the exported workspace as files (CLI)." +
+      caption: "Pass rate (%) with our Slack tools over MCP (MCP) and with the exported workspace as files (CLI)." +
         (avgGain != null ? " Average overall gain with CLI: " + signed(avgGain) + " points." : ""),
       columns: [{ key: "model", label: "Model" }, { key: "harness", label: "Harness" }, { key: "access", label: "Access" }]
         .concat(TABLE_METRICS.map(function (m) { return { key: m.key, label: m.label, num: true, fmt: p2 }; })),
