@@ -24,7 +24,7 @@ The project inherits the user site's custom domain: [https://huanzhimao.github.i
 
 Keep the canonical URL, `og:url`, `og:image`, and `twitter:image` in `index.html` aligned with the production domain and `/SlackBench/` path. Social-card image URLs must remain absolute. After changing the domain or deployment path, update those tags and verify the published page and assets.
 
-## Edit links (paper, arXiv, Hugging Face)
+## Edit links (paper, arXiv, blog, Hugging Face)
 
 Every external link is set in **`assets/js/config.js`**:
 
@@ -33,6 +33,7 @@ links: {
   paper: "https://openreview.net/forum?id=Nc9EWtWWx4",
   neurips: "https://neurips.cc/virtual/2026/poster/139475",
   arxiv: "https://arxiv.org/abs/2611.05512",
+  blog: "https://bespokelabs.ai/blog/slackbench",  // blog post on the Bespoke Labs website
   dataset: "https://huggingface.co/datasets/HuanzhiMao/SlackBench",  // environment data (Hugging Face)
   harbor: "https://github.com/harbor-framework/harbor"
 },
